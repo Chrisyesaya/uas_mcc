@@ -1,6 +1,6 @@
 # Gym Membership with Roles
 
-A Flutter app where members manage a gym plan and admins manage the gym, on Firebase. Final project for a mobile computing course.
+A Flutter app where members manage a gym plan and admins manage the gym, on Firebase.
 
 ## What it does
 
